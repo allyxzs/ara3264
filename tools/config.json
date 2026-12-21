@@ -1,0 +1,33 @@
+{
+ "n": 3264,
+ "name": "Basketry Quote Builder",
+ "function": "builds an honest basketry quote from materials, bench time and margin",
+ "palette": "#84cc16",
+ "layout": "rail",
+ "port": 32640,
+ "defaults": [
+  64.0,
+  3.17,
+  35.0,
+  30.0
+ ],
+ "result": [
+  227.44,
+  110.95,
+  174.95,
+  113.72
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 48 H98 L88 100 H32Z M35 48 #84cc1640 22 80 22 85 48\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\"/><path d=\"M28 68 H92 M32 86 H88\" stroke=\"#84cc16\" stroke-width=\"4\"/></svg>"
+}
