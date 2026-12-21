@@ -1,0 +1,10 @@
+name: ara3264
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Basketry Quote Builder — builds an honest basketry quote from materials, bench time and margin (ARA 3264, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3264:
+    main: src/main.cr
